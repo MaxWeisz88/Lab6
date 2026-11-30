@@ -16,7 +16,7 @@ def play(n, hist, lw, lc, y):
 
     # Probability that we win if we choose k
     win = []
-    no_unique_below = 1.0      # P(no smaller number is unique among the others)
+    no_unique_below = 1.0 # P(no smaller number is unique among the others)
     for k in range(100):
         win.append(math.exp(-lam[k]) * no_unique_below)
         no_unique_below *= 1.0 - lam[k] * math.exp(-lam[k])
